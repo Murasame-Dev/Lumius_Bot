@@ -1,0 +1,6 @@
+/plugins/setessence/__pycache__
+*.lock
+/plugins/groupjoinmsg/__pycache__
+/plugins/gitpull/__pycache__
+/plugins/Fa-Bing-Wen-Xue/__pycache__
+.env.prod
